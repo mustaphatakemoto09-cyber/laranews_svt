@@ -1,0 +1,37 @@
+Note: Using configuration file /home/mtake/webpro/hafa/phpstan.neon.
+<?xml version="1.0" encoding="UTF-8"?>
+<checkstyle>
+<file name="app/Http/Controllers/Settings/PasswordController.php">
+  <error line="32" column="1" severity="error" message="Cannot call method update() on App\Models\User|null." source="method.nonObject" />
+  <error line="33" column="1" severity="error" message="Cannot access offset 'password' on mixed." source="offsetAccess.nonOffsetAccessible" />
+</file>
+<file name="app/Http/Controllers/Settings/ProfileController.php">
+  <error line="22" column="1" severity="error" message="Instanceof between App\Models\User|null and Illuminate\Contracts\Auth\MustVerifyEmail will always evaluate to false." source="instanceof.alwaysFalse" />
+  <error line="32" column="1" severity="error" message="Cannot call method fill() on App\Models\User|null." source="method.nonObject" />
+  <error line="34" column="1" severity="error" message="Cannot call method isDirty() on App\Models\User|null." source="method.nonObject" />
+  <error line="35" column="1" severity="error" message="Cannot access property $email_verified_at on App\Models\User|null." source="property.nonObject" />
+  <error line="38" column="1" severity="error" message="Cannot call method save() on App\Models\User|null." source="method.nonObject" />
+  <error line="56" column="1" severity="error" message="Cannot call method delete() on App\Models\User|null." source="method.nonObject" />
+</file>
+<file name="app/Http/Controllers/Settings/TwoFactorAuthenticationController.php">
+  <error line="33" column="1" severity="error" message="Cannot call method hasEnabledTwoFactorAuthentication() on App\Models\User|null." source="method.nonObject" />
+</file>
+<file name="app/Http/Middleware/HandleInertiaRequests.php">
+  <error line="41" column="1" severity="error" message="Parameter #1 $string of function str expects string|null, mixed given." source="argument.type" />
+</file>
+<file name="app/Http/Requests/Settings/ProfileUpdateRequest.php">
+  <error line="28" column="1" severity="error" message="Cannot access property $id on App\Models\User|null." source="property.nonObject" />
+</file>
+<file name="app/Models/User.php">
+  <error line="16" column="1" severity="error" message="Class App\Models\User uses generic trait Illuminate\Database\Eloquent\Factories\HasFactory but does not specify its types: TFactory" source="missingType.generics" />
+</file>
+<file name="app/Providers/FortifyServiceProvider.php">
+  <error line="86" column="1" severity="error" message="Parameter #1 $value of static method Illuminate\Support\Str::lower() expects string, mixed given." source="argument.type" />
+</file>
+<file name="config/database.php">
+  <error line="150" column="1" severity="error" message="Parameter #1 $title of static method Illuminate\Support\Str::slug() expects string, bool|string given." source="argument.type" />
+</file>
+<file name="config/session.php">
+  <error line="132" column="1" severity="error" message="Parameter #1 $title of static method Illuminate\Support\Str::slug() expects string, bool|string given." source="argument.type" />
+</file>
+</checkstyle>
